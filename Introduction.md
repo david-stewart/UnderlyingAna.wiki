@@ -9,4 +9,18 @@ which in turn is required to compile the code with the contained MakeFile.
 
 The primary source code is that under /src/PicoJetUnderlyingActivity.cxx.
 
-The .gitignore file ignores the generated /bin/* 
+The .gitignore file ignores the generated /bin/* and /lib/* directories.
+
+To get this code to run:
+
+* Download the requisite files. 
+
+* Hand generate the directories /bin/ and /lib/
+
+* Inspect the script SetEnvironment.sh and make sure that it points to the requisite libraries
+(FastJet, RooUnfold, ROOT, etc...).
+
+* Run: source SetEnvironment.sh
+
+* Run: make
+ 
