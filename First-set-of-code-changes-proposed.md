@@ -14,4 +14,4 @@ Note that two C++ libraries have already been written for this purpose. The resu
 
 (optionally, comment lines begin with //)
 
-The program itself then reads the input file to an object whose members are the "keywords". E.g. if the input file has two input lines read as "dca   1.5" and "a line reading "dca    1.5" and this file is read into the input reader object "user", then this value is accessed in the 
+The program itself then reads the input file to an object whose members are the "keywords". E.g. if the input file has two input lines read as "VzCut    30" and a line reading "VzDiffCut   5" and this file is read into the input reader object "user", then these values are accessed as "user.VzCut" and "user.VzDiffCut" in the source code.
