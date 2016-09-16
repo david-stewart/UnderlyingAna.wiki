@@ -4,7 +4,7 @@ The first set of changes (quick) are simply ease of use, documentation, and main
 
 * Modify input/output:
 
-     1. Use an input file which the user can specify from the command line. If no file is specified, then default to "user.i" or "user.c" (for user.input or user.copy). Also may input a path name, e.g. "<path>/", at which point the program will look for <path>/user.i or <path>/user.c. If an input file cannot be found then the program will exit on an error.
+     1. Use an input file which the user can specify from the command line. If no file is specified, then default to "user.i" (for user.i). Also may input a path name, e.g. "<path>/", at which point the program will look for <path>/user.i. If an input file cannot be found then the program will exit on an error.
 
      2. One of the input parameters will be the output directory. When run, the program will echo the input file into the output directory as "user.c", as well as print the actual parameters as-read from the input file.
 
