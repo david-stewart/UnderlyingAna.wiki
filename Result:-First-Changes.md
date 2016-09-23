@@ -1,4 +1,4 @@
-The first set of changes are implemented about as proposed. The code now:
+The first set of changes are implemented about as proposed with commit 4a5d364. The code now:
 
 * Takes an input file (default "user.i") which contains an input keyword "ofil" along with the following variable number of command line arguments. Note that with the exception of the first argument, all of the others simply overwrite the value of the keyword given in the actual input file:
 
@@ -13,4 +13,3 @@ The first set of changes are implemented about as proposed. The code now:
     (5) systematics parameter "IntTowScale"
 
     (6) parameter mEffUn
-
